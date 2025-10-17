@@ -1,0 +1,26 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Connect Four";
+}
+
+<div class="game-wrapper">
+  <div class="text-center">
+      <h1 class="display-4 mb-3">Connect Four</h1>
+      <div class="game-controls d-flex align-items-center justify-content-center mb-3">
+          <label for="playerCount" class="me-2 mb-0">Players:</label>
+          <select id="playerCount" class="form-select form-select-sm w-auto me-3" aria-label="Select number of players">
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+          </select>
+          <button id="resetBtn" class="btn btn-primary me-3">Reset</button>
+          <span id="status" class="fw-bold status">Player 1's turn</span>
+      </div>
+      <div id="board" class="board mx-auto" aria-label="Connect Four board"></div>
+  </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/connect4.js" asp-append-version="true"></script>
+}

@@ -1,0 +1,41 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE folders
+.vs/
+.vscode/
+
+# Logs and temp
+*.log
+*.tmp
+
+# ASP.NET scaffolding cache
+ScaffoldingReadMe.txt
+
+# NuGet
+*.nupkg
+# Packages folder (if used)
+packages/
+
+# Publish artifacts
+**/Properties/PublishProfiles/*
+*/publish/
+
+# Tooling
+node_modules/
+lib/
+
+# Resharper / Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# OS files
+.DS_Store
+Thumbs.db
